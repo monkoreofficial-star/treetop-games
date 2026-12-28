@@ -2,6 +2,23 @@
   "format": 1,
   "games": [
     {
+      "id": "com.canopyplayground.vr",
+      "added": "2026-12-28",
+      "name": "MONKORE",
+      "tagline": "",
+      "about": "",
+      "notes": "",
+      "featured": false,
+      "cover": "https://raw.githubusercontent.com/monkoreofficial-star/treetop-games/main/covers/com.canopyplayground.vr-6813288b43.jpg",
+      "version": "12.0",
+      "code": 26,
+      "size": 174560750,
+      "sha256": "adb2f49091ee9646da237c56d620feea7ec13b418f61caa04bb217c2f9462bf2",
+      "signer": "60856bd81d6b53904f6687e20d5ee539257e6562a704b3e1697a1f1da466312e",
+      "apk": "https://github.com/monkoreofficial-star/treetop-games/releases/download/com.canopyplayground.vr/MONKORE-26-adb2f490.apk",
+      "updated": "2026-12-28"
+    },
+    {
       "id": "com.monkeywarfare.prototype",
       "added": "2026-12-28",
       "name": "Monkey Warfare",
