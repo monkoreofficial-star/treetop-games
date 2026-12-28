@@ -18,5 +18,16 @@
       "apk": "https://github.com/monkoreofficial-star/treetop-games/releases/download/com.monkeywarfare.prototype/Monkey-Warfare-1-00e697d4.apk",
       "updated": "2026-12-28"
     }
-  ]
+  ],
+  "store": {
+    "id": "com.treetop.store",
+    "name": "Treetop",
+    "version": "1.0",
+    "code": 1,
+    "size": 45728,
+    "sha256": "aa9684213e98ff7ebd8c70695360e2f7b13af4ddf3e998370b57f4508b262212",
+    "signer": "f2d58a4c85928817c61ce7040dc85e164d254ca8a6bab775e840bcbfd0913884",
+    "apk": "https://github.com/monkoreofficial-star/treetop-games/releases/download/treetop-app/Treetop.apk",
+    "updated": "2026-12-28"
+  }
 }
