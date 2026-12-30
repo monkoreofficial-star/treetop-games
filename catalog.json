@@ -2,6 +2,22 @@
   "format": 1,
   "games": [
     {
+      "id": "com.PanGames.whendafuckingbelsring",
+      "added": "2026-12-30",
+      "name": "kord",
+      "tagline": "",
+      "about": "",
+      "notes": "",
+      "featured": false,
+      "version": "0.19",
+      "code": 18,
+      "size": 145442424,
+      "sha256": "642c112ab7e2d36bf3c7e89116e8594eb2bf39ef832d51ee2beba9b31aaeec3d",
+      "signer": "",
+      "apk": "https://github.com/monkoreofficial-star/treetop-games/releases/download/com.PanGames.whendafuckingbelsring/kord-18-642c112a.apk",
+      "updated": "2026-12-30"
+    },
+    {
       "id": "com.canopyplayground.vr",
       "added": "2026-12-28",
       "name": "MONKORE",
