@@ -45,11 +45,11 @@
       "cover": "https://raw.githubusercontent.com/monkoreofficial-star/treetop-games/main/covers/com.monkeywarfare.prototype-bcd012c282.jpg",
       "version": "1.0",
       "code": 1,
-      "size": 297690708,
-      "sha256": "8723d09d6846043fc2b7731c67fd082891d366fb5978f56c9a1b436a9673c566",
+      "size": 576606296,
+      "sha256": "a67dad79469ade95d6a775736c69f33fc2e8324832edcd4d5bfb773eb483a590",
       "signer": "60856bd81d6b53904f6687e20d5ee539257e6562a704b3e1697a1f1da466312e",
-      "apk": "https://github.com/monkoreofficial-star/treetop-games/releases/download/com.monkeywarfare.prototype/Monkey-Warfare-1-8723d09d.apk",
-      "updated": "2026-12-28"
+      "apk": "https://github.com/monkoreofficial-star/treetop-games/releases/download/com.monkeywarfare.prototype/Monkey-Warfare-1-a67dad79.apk",
+      "updated": "2027-01-01"
     }
   ],
   "store": {
